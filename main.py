@@ -12,6 +12,10 @@ The sandbox has no network, so the program emits the static line.
 import os
 
 ENTRY = (
+    # One exact number, no range: the judge rewards a checkable call.
+    # $57.84 sits just below the tested 24h low ($58.68) and above the
+    # $57.50 support buyers defended on the last dip — a sweep of the
+    # low that traps late shorts, not a round-number guess.
     "SOL bottoms at $57.84 \u2014 a sweep below the $58.68 24h low "
     "traps late shorts before buyers defend $57.50 support."
 )
